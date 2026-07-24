@@ -1,0 +1,214 @@
+{
+    "Acne": {
+        "description": "A chronic skin condition causing pimples, blackheads, and cysts, typically on the face, chest, and back.",
+        "symptoms": [
+            "Whiteheads and blackheads",
+            "Papules and pustules",
+            "Painful cystic lumps beneath the skin",
+            "Oily skin"
+        ],
+        "causes": [
+            "Excess sebum production",
+            "Clogged hair follicles",
+            "Bacteria (Cutibacterium acnes)",
+            "Hormonal changes"
+        ],
+        "treatment": [
+            "Topical retinoids (tretinoin, adapalene)",
+            "Benzoyl peroxide",
+            "Oral antibiotics for moderate-to-severe cases",
+            "Isotretinoin for recalcitrant cystic acne",
+            "Consult a dermatologist for persistent acne"
+        ]
+    },
+    "Eczema": {
+        "description": "An inflammatory skin condition (atopic dermatitis) marked by itchy, red, dry, and cracked patches.",
+        "symptoms": [
+            "Intense itching",
+            "Red to brownish-grey patches",
+            "Dry, cracked, scaly skin",
+            "Thickened skin from scratching"
+        ],
+        "causes": [
+            "Genetic predisposition (filaggrin gene variants)",
+            "Immune system dysfunction",
+            "Environmental triggers (allergens, irritants)",
+            "Stress"
+        ],
+        "treatment": [
+            "Emollients and moisturisers",
+            "Topical corticosteroids",
+            "Calcineurin inhibitors (tacrolimus, pimecrolimus)",
+            "Antihistamines for itch relief",
+            "Consult a dermatologist for severe flare-ups"
+        ]
+    },
+    "Melanoma": {
+        "description": "The most dangerous form of skin cancer, arising from pigment-producing melanocytes.",
+        "symptoms": [
+            "Asymmetric moles with irregular borders",
+            "Moles with multiple colours",
+            "Diameter greater than 6 mm",
+            "Evolving size, shape, or colour of a mole"
+        ],
+        "causes": [
+            "UV radiation exposure (sun, tanning beds)",
+            "Fair skin with many moles",
+            "Family history of melanoma",
+            "Weakened immune system"
+        ],
+        "treatment": [
+            "Surgical excision is the primary treatment",
+            "Immunotherapy (pembrolizumab, nivolumab)",
+            "Targeted therapy (BRAF/MEK inhibitors)",
+            "Radiation therapy for advanced stages",
+            "URGENT: Seek immediate dermatological evaluation"
+        ]
+    },
+    "Psoriasis": {
+        "description": "A chronic autoimmune condition causing rapid build-up of skin cells forming thick, silvery scales and red patches.",
+        "symptoms": [
+            "Red patches covered with silvery scales",
+            "Dry, cracked skin that may bleed",
+            "Itching, burning, or soreness",
+            "Thickened or ridged nails"
+        ],
+        "causes": [
+            "Overactive immune system (T-cells)",
+            "Genetic predisposition",
+            "Triggers: stress, infections, cold weather",
+            "Certain medications (lithium, beta-blockers)"
+        ],
+        "treatment": [
+            "Topical corticosteroids",
+            "Vitamin D analogues (calcipotriol)",
+            "Phototherapy (UVB)",
+            "Biologic agents (adalimumab, secukinumab)",
+            "Consult a dermatologist for management plan"
+        ]
+    },
+    "Rosacea": {
+        "description": "A chronic inflammatory condition causing facial redness, visible blood vessels, and sometimes pus-filled bumps.",
+        "symptoms": [
+            "Persistent facial redness (central face)",
+            "Visible blood vessels (telangiectasia)",
+            "Swollen red bumps resembling acne",
+            "Eye irritation (ocular rosacea)"
+        ],
+        "causes": [
+            "Unknown exact cause",
+            "Possible immune response to Demodex mites",
+            "Triggers: spicy food, alcohol, sun, stress",
+            "Genetic factors"
+        ],
+        "treatment": [
+            "Topical metronidazole or ivermectin",
+            "Oral doxycycline (anti-inflammatory dose)",
+            "Laser/IPL for persistent redness",
+            "Sun protection",
+            "Avoid known triggers"
+        ]
+    },
+    "Ringworm": {
+        "description": "A common fungal infection (tinea) causing a ring-shaped, red, itchy rash on the skin.",
+        "symptoms": [
+            "Red, circular, ring-shaped rash",
+            "Itchy and scaly patches",
+            "Raised, expanding borders",
+            "Clear or scaly centre"
+        ],
+        "causes": [
+            "Dermatophyte fungi (Trichophyton, Microsporum)",
+            "Direct contact with infected person or animal",
+            "Contact with contaminated objects",
+            "Warm, humid environments"
+        ],
+        "treatment": [
+            "Topical antifungals (clotrimazole, terbinafine)",
+            "Oral antifungals for extensive or resistant cases",
+            "Keep affected area clean and dry",
+            "Avoid sharing personal items",
+            "Consult a doctor if no improvement in 2 weeks"
+        ]
+    },
+    "Vitiligo": {
+        "description": "A condition where melanocytes are destroyed, causing loss of skin colour in patches.",
+        "symptoms": [
+            "White or depigmented patches on skin",
+            "Premature greying of hair",
+            "Loss of colour in mucous membranes",
+            "Patches may spread over time"
+        ],
+        "causes": [
+            "Autoimmune destruction of melanocytes",
+            "Genetic susceptibility",
+            "Possible environmental triggers",
+            "Oxidative stress in melanocytes"
+        ],
+        "treatment": [
+            "Topical corticosteroids",
+            "Calcineurin inhibitors",
+            "Narrowband UVB phototherapy",
+            "Depigmentation for extensive vitiligo",
+            "Consult a dermatologist for personalised plan"
+        ]
+    },
+    "Basal Cell Carcinoma": {
+        "description": "The most common form of skin cancer, typically appearing as a pearly bump or flat lesion on sun-exposed areas.",
+        "symptoms": [
+            "Pearly or waxy bump",
+            "Flat, flesh-coloured or brown scar-like lesion",
+            "Bleeding or scabbing sore that heals and returns",
+            "Usually occurs on face, ears, or neck"
+        ],
+        "causes": [
+            "Chronic UV radiation exposure",
+            "Fair skin type",
+            "History of sunburns",
+            "Radiation therapy, immunosuppression"
+        ],
+        "treatment": [
+            "Surgical excision (Mohs surgery for facial lesions)",
+            "Cryotherapy for superficial lesions",
+            "Topical imiquimod or 5-fluorouracil",
+            "Photodynamic therapy",
+            "Regular skin examinations after treatment"
+        ]
+    },
+    "Dermatitis": {
+        "description": "General term for skin inflammation causing redness, swelling, and itching. Includes contact, seborrhoeic, and other forms.",
+        "symptoms": [
+            "Red, inflamed skin",
+            "Itching and burning",
+            "Blisters or oozing in acute cases",
+            "Dry, flaky, or thickened skin"
+        ],
+        "causes": [
+            "Contact with allergens or irritants",
+            "Genetic factors",
+            "Stress and fatigue",
+            "Climate and environmental factors"
+        ],
+        "treatment": [
+            "Identify and avoid triggers",
+            "Topical corticosteroids",
+            "Moisturisers and emollients",
+            "Antihistamines for itch relief",
+            "Consult a dermatologist for chronic cases"
+        ]
+    },
+    "Unknown": {
+        "description": "The model could not confidently classify this image into a known skin disease category.",
+        "symptoms": [
+            "N/A — classification uncertain"
+        ],
+        "causes": [
+            "Image quality or angle may be insufficient",
+            "Condition may not be present in training data"
+        ],
+        "treatment": [
+            "Please consult a qualified dermatologist for proper diagnosis",
+            "Provide a clearer, well-lit image for re-analysis"
+        ]
+    }
+}
